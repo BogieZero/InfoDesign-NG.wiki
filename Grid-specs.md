@@ -1,0 +1,1 @@
+The grid is set in the Body element in the main CSS.
