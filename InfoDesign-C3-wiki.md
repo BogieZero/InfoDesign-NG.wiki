@@ -1,3 +1,3 @@
-Welcome to the InfoDesign-NG wiki!
+Welcome to the InfoDesign-C3 wiki!
 
 ## Our philosophy
