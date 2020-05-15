@@ -1,0 +1,1 @@
+Sharing knowledge is better than having it.
